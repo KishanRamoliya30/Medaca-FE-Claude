@@ -365,5 +365,92 @@
     "description": "Are you sure you want to sign out of Medaca?",
     "confirm": "Confirm sign out",
     "cancel": "Cancel"
+  },
+  "homeServices": {
+    "brand": "HomeCare",
+    "homeLabel": "HomeCare home",
+    "skip": "Skip to content",
+    "nav": {
+      "label": "HomeCare navigation",
+      "home": "Home",
+      "services": "Services",
+      "contact": "Contact Us",
+      "signIn": "Sign In"
+    },
+    "hero": {
+      "title": "Home services at your doorstep",
+      "subtitle": "Your one-stop destination for home care.",
+      "searchLabel": "Search services",
+      "searchPlaceholder": "Search for “Ac Cleaning Service”",
+      "searchButton": "Search",
+      "stats": {
+        "customersValue": "5M+",
+        "customers": "Customers Globally",
+        "servicesValue": "500+",
+        "services": "Services"
+      }
+    },
+    "categories": {
+      "title": "What are you looking for?",
+      "next": "Show more categories",
+      "items": {
+        "womenSalon": "Women’s Salon & Spa",
+        "menSalon": "Men’s Salon & Massage",
+        "acRepair": "Ac & Appliance Repair",
+        "cleaning": "Cleaning",
+        "electrician": "Electrician, Plumber & Carpenter",
+        "painting": "Painting & Water Proofing"
+      }
+    },
+    "services": {
+      "popular": "Popular Services",
+      "all": "All Services",
+      "seeMore": "See More",
+      "seeMoreLabel": "See more {{section}}",
+      "next": "Show more {{section}}",
+      "startsAt": "Starts at",
+      "add": "Add",
+      "addLabel": "Add {{service}}",
+      "items": {
+        "washingMachine": "Washing machine checkup",
+        "acRepair": "AC repair (split/ window)",
+        "intenseBathroom": "Intense bathroom cleaning",
+        "classicBathroom": "Classic bathroom cleaning",
+        "tapRepair": "Tap Repair",
+        "tapRepairs": "Tap Repairs",
+        "fanRepair": "Fan repair (ceiling/ exhaust/ wall)",
+        "jetSpray": "Jet spray (installation/ repair)",
+        "flushTank": "Flush tank repair (external PVC)",
+        "drillHang": "Drill & hang (wall decor)"
+      }
+    },
+    "join": {
+      "title": "Want to Join Us?",
+      "subtitle": "Become a service partner and Join 40,000+ partners across India.",
+      "cta": "Join Now"
+    },
+    "footer": {
+      "label": "HomeCare footer",
+      "company": "Company",
+      "about": "About Us",
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "careers": "Careers",
+      "customers": "For Customers",
+      "reviews": "Reviews",
+      "categories": "Categories",
+      "blogs": "Blogs",
+      "contact": "Contact Us",
+      "professionals": "For Professionals",
+      "becomePartner": "Become a Service Partner",
+      "download": "Download",
+      "appStore": "Download on the App Store",
+      "googlePlay": "Get it on Google Play",
+      "social": "HomeCare on social media",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "linkedin": "LinkedIn",
+      "copyright": "© Copyright {{year}} HomeCare"
+    }
   }
 }

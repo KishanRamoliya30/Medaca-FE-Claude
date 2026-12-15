@@ -12,6 +12,7 @@ describe('paths module', () => {
     expect(ROUTES.doctorsSurvey).toBe('/ultimarc-survey/doctors');
     expect(ROUTES.facilitiesSurvey).toBe('/ultimarc-survey/facilities');
     expect(ROUTES.biologicalData).toBe('/biological-data-reference');
+    expect(ROUTES.homeServices).toBe('/home-services');
   });
 
   it('encodes URI components in doctor detail path', () => {
