@@ -365,5 +365,92 @@
     "description": "Medacaからログアウトしてもよろしいですか？",
     "confirm": "ログアウトする",
     "cancel": "キャンセル"
+  },
+  "homeServices": {
+    "brand": "HomeCare",
+    "homeLabel": "HomeCare ホーム",
+    "skip": "本文へスキップ",
+    "nav": {
+      "label": "HomeCare ナビゲーション",
+      "home": "ホーム",
+      "services": "サービス",
+      "contact": "お問い合わせ",
+      "signIn": "サインイン"
+    },
+    "hero": {
+      "title": "ご自宅に届くホームサービス",
+      "subtitle": "ホームケアのすべてがここに。",
+      "searchLabel": "サービスを検索",
+      "searchPlaceholder": "「エアコンクリーニング」を検索",
+      "searchButton": "検索",
+      "stats": {
+        "customersValue": "500万+",
+        "customers": "世界中のお客様",
+        "servicesValue": "500+",
+        "services": "サービス"
+      }
+    },
+    "categories": {
+      "title": "どのサービスをお探しですか？",
+      "next": "カテゴリーをさらに表示",
+      "items": {
+        "womenSalon": "女性向けサロン＆スパ",
+        "menSalon": "男性向けサロン＆マッサージ",
+        "acRepair": "エアコン・家電修理",
+        "cleaning": "クリーニング",
+        "electrician": "電気・配管・大工工事",
+        "painting": "塗装・防水工事"
+      }
+    },
+    "services": {
+      "popular": "人気のサービス",
+      "all": "すべてのサービス",
+      "seeMore": "もっと見る",
+      "seeMoreLabel": "{{section}}をもっと見る",
+      "next": "{{section}}をさらに表示",
+      "startsAt": "料金目安",
+      "add": "追加",
+      "addLabel": "{{service}}を追加",
+      "items": {
+        "washingMachine": "洗濯機点検",
+        "acRepair": "エアコン修理（セパレート／窓用）",
+        "intenseBathroom": "浴室徹底クリーニング",
+        "classicBathroom": "浴室スタンダードクリーニング",
+        "tapRepair": "蛇口修理",
+        "tapRepairs": "蛇口の修理",
+        "fanRepair": "ファン修理（天井／換気扇／壁掛け）",
+        "jetSpray": "ハンドシャワー（取付／修理）",
+        "flushTank": "トイレタンク修理（外付けPVC）",
+        "drillHang": "穴あけ・壁掛け（ウォールデコ）"
+      }
+    },
+    "join": {
+      "title": "パートナーになりませんか？",
+      "subtitle": "サービスパートナーとして、インド全土の40,000人以上のパートナーに加わりましょう。",
+      "cta": "今すぐ参加"
+    },
+    "footer": {
+      "label": "HomeCare フッター",
+      "company": "会社情報",
+      "about": "会社概要",
+      "terms": "利用規約",
+      "privacy": "プライバシーポリシー",
+      "careers": "採用情報",
+      "customers": "お客様向け",
+      "reviews": "レビュー",
+      "categories": "カテゴリー",
+      "blogs": "ブログ",
+      "contact": "お問い合わせ",
+      "professionals": "プロフェッショナル向け",
+      "becomePartner": "サービスパートナーになる",
+      "download": "ダウンロード",
+      "appStore": "App Storeからダウンロード",
+      "googlePlay": "Google Playで手に入れよう",
+      "social": "HomeCare の SNS",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "linkedin": "LinkedIn",
+      "copyright": "© Copyright {{year}} HomeCare"
+    }
   }
 }

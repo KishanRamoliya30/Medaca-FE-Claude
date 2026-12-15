@@ -6,6 +6,7 @@ export const ROUTES = {
   facilitiesSurvey: '/ultimarc-survey/facilities',
   facilityDetail: '/ultimarc-survey/facilities/:facilityCode',
   biologicalData: '/biological-data-reference',
+  homeServices: '/home-services',
 } as const;
 
 export function getDoctorDetailPath(doctorCode: string): string {

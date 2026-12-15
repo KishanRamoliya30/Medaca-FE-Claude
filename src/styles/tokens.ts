@@ -165,6 +165,45 @@ export const breakpoints = {
   xl: 1600,
 } as const;
 
+/**
+ * HomeCare landing page tokens (Figma "Project Home Services").
+ * Scoped to the public /home-services page; mirrored as --hc-* in global.css.
+ * Do not use these in Medaca portal screens.
+ */
+export const homeCare = {
+  colors: {
+    primary: '#4540e1',
+    primaryDark: '#3632af',
+    primaryTint: '#ececfc',
+    accent: '#ffb752',
+    text: '#333333',
+    textLight: '#666666',
+    border: '#dde4ee',
+    surface: '#ffffff',
+    tile: '#f4f4f7',
+    footer: '#f5f5f5',
+    imageOverlay: 'rgba(0, 0, 0, 0.12)',
+  },
+  fontFamilies: {
+    main: '"Alexandria", "Noto Sans JP", system-ui, sans-serif',
+    price: '"Figtree", "Alexandria", system-ui, sans-serif',
+  },
+  radius: {
+    card: '16px',
+    panel: '24px',
+    pill: '40px',
+    search: '60px',
+    round: '100px',
+  },
+  shadows: {
+    floating: '0 2px 4px -1px #0000000f, 0 4px 6px -1px #0000001a',
+  },
+  layout: {
+    containerWidth: '1200px',
+    headerHeight: '79px',
+  },
+} as const;
+
 export const designTokens = {
   colors,
   fontFamilies,
@@ -176,6 +215,7 @@ export const designTokens = {
   shadows,
   zIndex,
   breakpoints,
+  homeCare,
 } as const;
 
 export default designTokens;

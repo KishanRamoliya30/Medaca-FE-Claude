@@ -71,3 +71,19 @@ it('renders unknown route fallback', () => {
     screen.getByRole('heading', { name: 'Page Not Found' }),
   ).toBeInTheDocument();
 });
+it('serves the public HomeCare page outside the Medaca layout', async () => {
+  vi.mocked(useAuth).mockReturnValue(
+    authState({ isAuthenticated: false, user: null }),
+  );
+  renderApp(<AppRoutes />, '/home-services');
+  expect(
+    await screen.findByRole('heading', {
+      level: 1,
+      name: 'Home services at your doorstep',
+    }),
+  ).toBeInTheDocument();
+  expect(
+    screen.queryByRole('button', { name: 'Sign in with Microsoft SSO' }),
+  ).not.toBeInTheDocument();
+  expect(screen.queryByText('Medical data management platform')).toBeNull();
+});

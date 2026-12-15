@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { Route, Routes } from 'react-router';
 import { AppLayout } from '@/layouts/AppLayout';
 import { HomePage } from '@/pages/HomePage';
@@ -10,11 +11,28 @@ import { FacilityDetailPage } from '@/pages/FacilityDetailPage';
 import { FacilitySearchPage } from '@/pages/FacilitySearchPage';
 import { ProtectedRoute } from '@/components/common/ProtectedRoute';
 import { RequireAuth } from '@/components/common/RequireAuth';
+import { Loader } from '@/components/common/Loader';
 import { ROUTES } from './paths';
+
+// Public HomeCare landing page: lazy so its fonts and images stay out of the
+// Medaca portal bundle.
+const HomeServicesPage = lazy(() =>
+  import('@/pages/HomeServicesPage').then((module) => ({
+    default: module.HomeServicesPage,
+  })),
+);
 
 export function AppRoutes() {
   return (
     <Routes>
+      <Route
+        path={ROUTES.homeServices}
+        element={
+          <Suspense fallback={<Loader fullScreen />}>
+            <HomeServicesPage />
+          </Suspense>
+        }
+      />
       <Route element={<AppLayout />}>
         <Route path={ROUTES.login} element={<LoginPage />} />
         <Route
